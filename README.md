@@ -6,7 +6,7 @@ Data analysis of [`ORIGINAL-DATASET/teams_clean.csv`](ORIGINAL-DATASET/teams_cle
 
 ```text
 Cricket-ML-Analysis/
-├── DATA ANALYSIS IN PYTHON .py/
+├── analysis/
 │   └── analysis.py                        # Complete Python analysis for all 10 questions
 ├── ORIGINAL-DATASET/
 │   └── teams_clean.csv                    # Raw batting scorecard dataset
@@ -45,7 +45,7 @@ Requires Python 3 with `pandas`, `numpy`, `matplotlib`, and `seaborn`:
 
 ```bash
 # 1. Run the data analysis (prints Q1–Q10 and exports CSVs)
-python "DATA ANALYSIS IN PYTHON .py/analysis.py"
+python analysis/analysis.py
 
 # 2. Generate all 10 charts (saves PNGs to visualization/)
 python visualization/generate_charts.py

@@ -5,7 +5,7 @@ answers for all 10 questions in Cricket 10 Questions.pdf, and saves CSV
 summaries to `OUTPUT OF EACH-10-QUESTIONS IN EXCEL/`.
 
 Usage:
-    python "DATA ANALYSIS IN PYTHON .py/analysis.py"
+    python analysis/analysis.py
 """
 
 from pathlib import Path
